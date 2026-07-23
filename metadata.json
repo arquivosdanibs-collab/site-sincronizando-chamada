@@ -1,0 +1,6 @@
+{
+  "name": "Escolinha de Futebol",
+  "description": "Sistema de gestão completo para Escolinha de Futebol com atletas, chamadas, avaliações, relatórios e WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
